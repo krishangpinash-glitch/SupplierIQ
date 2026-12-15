@@ -1,0 +1,3 @@
+# Optional SDK for the Anthropic provider; Ollama needs no Python SDK.
+-r requirements.txt
+anthropic>=0.40
